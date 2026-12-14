@@ -4,6 +4,8 @@ Final project · ROS 2 Humble · Unity simulator only
 
 This project combines an occupancy map, global path planning, path smoothing and an autonomous path-following controller. Two independently configured tests assess endurance and fastest completion time.
 
+**[Read the full technical project report](PROJECT_REPORT.md)** — project overview, mapping, Dijkstra planning, PCHIP smoothing, autonomous control, test results, ROS bag and reproduction notes.
+
 ## Evaluation results
 
 | Metric | Test 1 — 10-lap endurance | Test 2 — fastest lap |
