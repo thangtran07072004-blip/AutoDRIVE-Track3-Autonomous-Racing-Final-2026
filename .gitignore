@@ -6,6 +6,8 @@ build/
 install/
 log/
 *.db3
+# Keep the submitted PID v5.2 evidence bag while ignoring other local bag databases.
+!results/test1_pid_v5_2/track3_10laps_0.db3
 *.db3-wal
 *.db3-shm
 *.mp4
