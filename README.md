@@ -70,7 +70,9 @@ An additional ROS 2 Humble implementation is included at [`ros2_ws/src/track3_pi
 
 ![Track 3 corrected velocity profile](figures/Track3_Corrected_Velocity_Profile.png)
 
-This is a separate controller implementation; the V848 evaluation results above do not validate PID v5.2. The uploaded two-vehicle bridge files are preserved under [`bridge/reference_multi_vehicle`](bridge/reference_multi_vehicle/README.md) rather than replacing the active packet-timestamped bridge and its command watchdog.
+This is a separate controller implementation; the V848 evaluation results above do not validate PID v5.2. The project runtime uses one vehicle only: `f1tenth_1`. The multi-vehicle sample is archived under [`bridge/reference_multi_vehicle`](bridge/reference_multi_vehicle/README.md) for reference only and is not part of the single-vehicle launch.
+
+A separate PID v5.2 10-lap rosbag has now been analyzed and documented at [`results/test1_pid_v5_2`](results/test1_pid_v5_2/README.md). IPS reconstruction finds 10 lap crossings, a fastest interval of approximately 68.646 s, and zero throttle/steering commands after the tenth crossing. This is separate from the V848 evaluation table above. The supplied bag does not contain collision ground truth, LiDAR, camera, map or ROS logs, so it cannot independently establish collision-free completion.
 
 ## System architecture
 
