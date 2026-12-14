@@ -18,6 +18,14 @@ ros2 bag play rosbag
 
 Do not replay the bag into the live driving ROS domain. The fastest-race test has separate log and telemetry evidence; a separate bag for it is not claimed unless supplied.
 
+## Additional recording — PID / Pure Pursuit v5.2
+
+A second, separate single-vehicle recording was supplied for the PID v5.2 controller. It is documented under [results/test1_pid_v5_2](../results/test1_pid_v5_2/README.md). This must not be merged with or substituted for the V848 endurance result above.
+
+The PID v5.2 SQLite3 bag contains 58,898 messages over 738.007681355 s and five topics: `/tf`, `/autodrive/f1tenth_1/ips`, `/autodrive/f1tenth_1/imu`, `/autodrive/f1tenth_1/steering_command`, and `/autodrive/f1tenth_1/throttle_command`. IPS-based reconstruction using the controller's 0.45 m trigger radius, 1.8 m exit radius and 10-lap limit finds ten lap crossings. The fastest reconstructed interval is approximately 68.646 s. Steering and throttle commands become zero immediately after the tenth crossing and remain zero for the rest of the recording.
+
+This second bag does not contain `/map`, LiDAR, camera, collision events or `/rosout`; it therefore supports the lap-count and stop analysis but does not independently prove collision-free driving. Lap times are approximate because IPS is sampled at about 4.28 Hz. See the separate lap-time CSV and topic-count report.
+
 ## Download
 
 [Original ROS bag and SHA256 checksums](../../../releases/tag/final-submission)
