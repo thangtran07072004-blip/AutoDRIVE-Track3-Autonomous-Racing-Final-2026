@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+build/
+install/
+log/
+*.db3
+*.db3-wal
+*.db3-shm
+*.mp4
+*.webm
+*.mkv
+*.zip
+*.tar.gz
+.env
+.env.*

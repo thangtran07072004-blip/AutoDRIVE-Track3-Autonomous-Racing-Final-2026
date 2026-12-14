@@ -1,0 +1,24 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797282275.553023421] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797282275.577981981] [rosbag2_storage]: Opened database '/home/admin2/autodrive_ws/endurance_runs/v848_10laps_stable_20261215_060432_814002/rosbag/rosbag_0.db3' for READ_WRITE.
+[INFO] [1797282275.630450707] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797282275.630485264] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797282275.631378934] [rosbag2_recorder]: Overriding subscription profile for /map
+[INFO] [1797282275.751558773] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1797282275.769471760] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle'
+[INFO] [1797282275.769740115] [rosbag2_recorder]: Overriding subscription profile for /tf_static
+[INFO] [1797282275.838859004] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1797282275.839603467] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering'
+[INFO] [1797282275.840073573] [rosbag2_recorder]: Subscribed to topic '/track3/endurance/global_path'
+[INFO] [1797282275.890752998] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/right_encoder'
+[INFO] [1797282275.891566606] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1797282275.892248636] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/lidar'
+[INFO] [1797282275.892722105] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/left_encoder'
+[INFO] [1797282275.893812253] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1797282275.894282655] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797282275.894360417] [rosbag2_recorder]: Recording...
+[INFO] [1797282279.926353305] [rosbag2_recorder]: Subscribed to topic '/track3/endurance/events'
+[INFO] [1797282279.926893377] [rosbag2_recorder]: Subscribed to topic '/track3/endurance/command_copy'
+[INFO] [1797282279.926912450] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1797283035.400805909] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797283035.419176252] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797283035.419429027] [rosbag2_recorder]: Recording stopped

@@ -1,0 +1,22 @@
+
+Files:             rosbag_0.db3
+Bag size:          96.0 MiB
+Storage id:        sqlite3
+Duration:          759.442467556s
+Start:             Dec 15 2026 06:04:35.894960143 (1797282275.894960143)
+End:               Dec 15 2026 06:17:15.337427699 (1797283035.337427699)
+Messages:          92909
+Topic information: Topic: /track3/endurance/command_copy | Type: std_msgs/msg/Float32MultiArray | Count: 7551 | Serialization Format: cdr
+                   Topic: /track3/endurance/events | Type: std_msgs/msg/String | Count: 13 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/imu | Type: sensor_msgs/msg/Imu | Count: 4897 | Serialization Format: cdr
+                   Topic: /rosout | Type: rcl_interfaces/msg/Log | Count: 1337 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/left_encoder | Type: sensor_msgs/msg/JointState | Count: 4897 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/lidar | Type: sensor_msgs/msg/LaserScan | Count: 4897 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 53864 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/right_encoder | Type: sensor_msgs/msg/JointState | Count: 4897 | Serialization Format: cdr
+                   Topic: /track3/endurance/global_path | Type: nav_msgs/msg/Path | Count: 760 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/steering | Type: std_msgs/msg/Float32 | Count: 4897 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /autodrive/f1tenth_1/throttle | Type: std_msgs/msg/Float32 | Count: 4897 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 1 | Serialization Format: cdr
+
