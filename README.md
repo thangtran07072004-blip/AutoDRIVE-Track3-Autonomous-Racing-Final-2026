@@ -64,6 +64,14 @@ Endurance timing covers ten closed loops from WP25 to WP25; fastest-race timing 
 
 ![Smoothed path](figures/Track3_FBX_Smoothed_Preview.png)
 
+## Additional ROS 2 PID / Pure Pursuit controller (v5.2)
+
+An additional ROS 2 Humble implementation is included at [`ros2_ws/src/track3_pid_controller`](ros2_ws/src/track3_pid_controller/README.md). It contains the uploaded PID/Pure Pursuit node, v5.2 parameter profile, keyboard teleoperation, and an optional IPS/IMU TF broadcaster. It uses the existing 714-point corrected Track 3 velocity-profile CSV in a packaged copy.
+
+![Track 3 corrected velocity profile](figures/Track3_Corrected_Velocity_Profile.png)
+
+This is a separate controller implementation; the V848 evaluation results above do not validate PID v5.2. The uploaded two-vehicle bridge files are preserved under [`bridge/reference_multi_vehicle`](bridge/reference_multi_vehicle/README.md) rather than replacing the active packet-timestamped bridge and its command watchdog.
+
 ## System architecture
 
 ```mermaid
