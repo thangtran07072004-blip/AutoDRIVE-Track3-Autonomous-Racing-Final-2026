@@ -41,6 +41,14 @@ Endurance timing covers ten closed loops from WP25 to WP25; fastest-race timing 
 
 ### Recorded data
 
+**[Download ROS Bag directly from repository](rosbag/track3_test1_rosbag.zip)**
+
+- [ROS Bag folder](rosbag/)
+- [SHA256 verification](rosbag/SHA256SUMS.txt)
+- Original recording: 92,909 messages, 13 topics.
+- Compressed archive: 40.96 MB.
+
+
 - [Download ROS bag and checksums](../../releases/tag/final-submission)
 - [Endurance lap times](results/test1_endurance/lap_times.csv)
 - [Endurance controller log](results/test1_endurance/controller.log)
