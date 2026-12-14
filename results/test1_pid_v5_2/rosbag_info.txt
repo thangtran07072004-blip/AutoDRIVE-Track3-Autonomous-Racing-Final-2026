@@ -1,0 +1,29 @@
+ROS 2 bag information — Track 3 PID v5.2 10-lap run
+
+File: track3_10laps_0.db3
+Storage identifier: sqlite3
+Duration: 738.007681355 s (12 min 18.007681355 s)
+Message count: 58898
+Vehicle: f1tenth_1
+Topics: 5
+
+Topic information:
+  /autodrive/f1tenth_1/throttle_command   std_msgs/msg/Float32       7339
+  /autodrive/f1tenth_1/steering_command   std_msgs/msg/Float32       7339
+  /autodrive/f1tenth_1/imu                sensor_msgs/msg/Imu        3159
+  /autodrive/f1tenth_1/ips                geometry_msgs/msg/Point    3159
+  /tf                                     tf2_msgs/msg/TFMessage     37902
+
+Derived telemetry:
+  IPS sampling rate: approximately 4.28 Hz
+  Lap crossings reconstructed: 10
+  Lap 10 crossing: approximately 696.549 s after first IPS sample
+  Throttle/steering commands become zero: approximately 696.609 s
+  Zero command samples after stop: 415 per command topic
+  Remaining recorded time after Lap 10: approximately 41.281 s
+
+SHA-256:
+  track3_10laps_0.db3  1a7bbaf71e1ca44c7eb2a5205a6c64d16f77786336045b1041fd93d724586824
+  metadata.yaml        b938d43efc6ac940a640ac0392f2ece40dcbe3058769370d647be0b96978c176
+
+Note: lap times are reconstructed from IPS positions, not read from a lap-event topic. The bag contains no collision, LiDAR, camera, map, or /rosout topic, so collision-free completion is not established by this bag alone.
