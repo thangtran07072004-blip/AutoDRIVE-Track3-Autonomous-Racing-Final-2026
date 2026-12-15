@@ -2,6 +2,11 @@
 
 This is a separate telemetry record for the single-vehicle ROS 2 PID/Pure Pursuit v5.2 controller. Do not combine these results with the V848 endurance results documented at the repository root: they are different controller runs.
 
+## External links
+
+- [ROS bags Google Drive folder](https://drive.google.com/drive/u/2/folders/1F7oqfcxfNYQXqNkDvdumoMUDKBw46IeZ)
+- [Project demonstration video on YouTube](https://youtu.be/O_Qx3UI3dBI)
+
 ## Recording
 
 - Bag database: `track3_10laps_0.db3`
