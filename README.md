@@ -34,7 +34,7 @@ Endurance timing covers ten closed loops from WP25 to WP25; fastest-race timing 
 
 ## Experimental Demonstration
 
-**[Watch both experimental tests on YouTube](https://youtu.be/VM9BlMPs33A)**
+**[Watch the project demonstration on YouTube](https://youtu.be/O_Qx3UI3dBI)**
 
 - Test 1: 10/10 laps, PASS.
 - Best endurance lap: 72.876381 seconds.
@@ -42,6 +42,8 @@ Endurance timing covers ten closed loops from WP25 to WP25; fastest-race timing 
 - Test 2: Fastest full race, 68.39 seconds.
 
 ### Recorded data
+
+**[Open the ROS bags Google Drive folder](https://drive.google.com/drive/u/2/folders/1F7oqfcxfNYQXqNkDvdumoMUDKBw46IeZ)**
 
 **[Download ROS Bag directly from repository](rosbag/track3_test1_rosbag.zip)**
 
