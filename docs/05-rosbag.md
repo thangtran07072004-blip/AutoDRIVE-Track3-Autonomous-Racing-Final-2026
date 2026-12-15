@@ -28,4 +28,8 @@ This second bag does not contain `/map`, LiDAR, camera, collision events or `/ro
 
 ## Download
 
+[Open the ROS bags Google Drive folder](https://drive.google.com/drive/u/2/folders/1F7oqfcxfNYQXqNkDvdumoMUDKBw46IeZ)
+
 [Original ROS bag and SHA256 checksums](../../../releases/tag/final-submission)
+
+[Watch the project demonstration on YouTube](https://youtu.be/O_Qx3UI3dBI)
